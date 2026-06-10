@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bear Fight at Night</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="stage" aria-label="Bear Fight at Night game">
+        <canvas id="gameCanvas" width="960" height="540"></canvas>
+
+        <div class="hud" aria-live="polite">
+          <div>
+            <span class="label">Health</span>
+            <strong id="healthText">100</strong>
+          </div>
+          <div>
+            <span class="label">Weapon</span>
+            <strong id="weaponText">Claws</strong>
+          </div>
+          <div>
+            <span class="label">Score</span>
+            <strong id="scoreText">0</strong>
+          </div>
+          <div>
+            <span class="label">Wave</span>
+            <strong id="waveText">1</strong>
+          </div>
+        </div>
+
+        <div id="messagePanel" class="message-panel">
+          <h1>Bear Fight at Night</h1>
+          <p>The night arena is full of ninjas. Survive each wave and grab weapon drops before they surround you.</p>
+          <button id="startButton" type="button">Start Game</button>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Touch controls">
+        <div class="move-pad">
+          <button data-move="up" aria-label="Move up">↑</button>
+          <button data-move="left" aria-label="Move left">←</button>
+          <button data-move="down" aria-label="Move down">↓</button>
+          <button data-move="right" aria-label="Move right">→</button>
+        </div>
+        <button id="attackButton" class="attack-button" type="button">Attack</button>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
